@@ -6,7 +6,7 @@
 Summary:	A library to create, manipulate and render SVG files
 Name:		wxsvg
 Version:	1.5.25
-Release:	8
+Release:	9
 License:	wxWidgets
 Group:		System/Libraries
 Url:		https://wxsvg.sourceforge.net/
@@ -19,7 +19,7 @@ BuildRequires:	libtool-base
 BuildRequires:	slibtool
 BuildRequires:	make
 BuildRequires:	ffmpeg-devel
-BuildRequires:	wxgtku3.2-devel
+BuildRequires:	wxgtku3.4-devel
 BuildRequires:	pkgconfig(cairo)
 BuildRequires:	pkgconfig(expat)
 BuildRequires:	pkgconfig(libart-2.0)
